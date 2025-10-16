@@ -1,0 +1,91 @@
+{
+  "page_id": "pricing",
+  "page_name": "Pricing",
+  "url": "/pricing",
+  "description": "Flexible payment plans, financing options, and discounts available at TechStore",
+  "keywords": [
+    "pricing",
+    "payment",
+    "pay",
+    "cost",
+    "finance",
+    "financing",
+    "installment",
+    "payment plans",
+    "credit card",
+    "paypal",
+    "apple pay",
+    "google pay",
+    "discount",
+    "student discount",
+    "bundle discount",
+    "trade-in",
+    "how to pay",
+    "payment options",
+    "monthly payments",
+    "interest free",
+    "0% APR"
+  ],
+  "content": {
+    "main_heading": "Pricing & Payment Options",
+    "payment_methods": [
+      "Credit/Debit Cards (Visa, MasterCard, Amex)",
+      "PayPal",
+      "Apple Pay",
+      "Google Pay",
+      "Installment Plans (0% APR for 12 months)"
+    ],
+    "financing_options": [
+      {
+        "name": "Standard Plan",
+        "description": "Pay in full - Get 5% discount"
+      },
+      {
+        "name": "6-Month Plan",
+        "description": "Split your purchase into 6 monthly payments",
+        "details": "0% interest on purchases over $500"
+      },
+      {
+        "name": "12-Month Plan",
+        "description": "Split your purchase into 12 monthly payments",
+        "details": "0% interest on purchases over $1000"
+      }
+    ],
+    "discounts": [
+      {
+        "type": "Student Discount",
+        "value": "10% off with valid student ID"
+      },
+      {
+        "type": "Bundle Discount",
+        "value": "15% off when buying 3+ items"
+      },
+      {
+        "type": "Trade-in Program",
+        "value": "Up to $500 off your new device"
+      },
+      {
+        "type": "Loyalty Program",
+        "value": "Earn 1 point per $1 spent"
+      }
+    ]
+  },
+  "faq": [
+    {
+      "question": "What payment methods do you accept?",
+      "answer": "We accept Credit/Debit Cards, PayPal, Apple Pay, Google Pay, and offer installment plans with 0% APR for 12 months."
+    },
+    {
+      "question": "Do you offer financing?",
+      "answer": "Yes! We have 6-month plans (0% interest over $500) and 12-month plans (0% interest over $1000)."
+    },
+    {
+      "question": "Are there any discounts available?",
+      "answer": "Yes! We offer 10% student discount, 15% bundle discount (3+ items), trade-in program (up to $500 off), and a loyalty program."
+    },
+    {
+      "question": "Can I pay in installments?",
+      "answer": "Absolutely! We offer 0% APR financing for 6 or 12 months on qualifying purchases."
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "page_id": "home",
+  "page_name": "Home",
+  "url": "/",
+  "description": "Homepage of TechStore - Your one-stop shop for cutting-edge technology and gadgets",
+  "keywords": [
+    "home",
+    "homepage",
+    "main page",
+    "welcome",
+    "tech store",
+    "technology shop",
+    "gadgets",
+    "latest technology",
+    "competitive pricing",
+    "expert support"
+  ],
+  "content": {
+    "main_heading": "Welcome to TechStore",
+    "subheading": "Your one-stop shop for cutting-edge technology and gadgets",
+    "features": [
+      {
+        "title": "Latest Technology",
+        "description": "We offer the newest smartphones, laptops, and accessories"
+      },
+      {
+        "title": "Competitive Pricing",
+        "description": "Best prices on the market with flexible payment options"
+      },
+      {
+        "title": "Expert Support",
+        "description": "24/7 customer support and technical assistance"
+      }
+    ]
+  },
+  "faq": [
+    {
+      "question": "What products do you sell?",
+      "answer": "We sell smartphones, laptops, tablets, and various tech accessories."
+    },
+    {
+      "question": "Do you offer support?",
+      "answer": "Yes, we provide 24/7 customer support and technical assistance."
+    },
+    {
+      "question": "What makes TechStore different?",
+      "answer": "We combine latest technology, competitive pricing, and expert support to provide the best customer experience."
+    }
+  ]
+}

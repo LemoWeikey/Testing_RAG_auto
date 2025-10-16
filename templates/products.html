@@ -1,0 +1,31 @@
+{% extends "base.html" %}
+
+{% block title %}Products - TechStore{% endblock %}
+
+{% block content %}
+<h1>{{ page_data.content.main_heading }}</h1>
+
+{% for category in page_data.content.categories %}
+<div class="product-category">
+    <h2>{{ category.name }}</h2>
+    <div class="products-grid">
+        {% for item in category['items'] %}
+        <div class="product-card">
+            <h3>{{ item.name }}</h3>
+            <p class="price">{{ item.price }}</p>
+        </div>
+        {% endfor %}
+    </div>
+</div>
+{% endfor %}
+
+<div class="faq-section">
+    <h2>Product FAQs</h2>
+    {% for faq in page_data.faq %}
+    <div class="faq-item">
+        <h4>{{ faq.question }}</h4>
+        <p>{{ faq.answer }}</p>
+    </div>
+    {% endfor %}
+</div>
+{% endblock %}

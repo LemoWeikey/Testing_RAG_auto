@@ -1,0 +1,81 @@
+{
+  "page_id": "about",
+  "page_name": "About",
+  "url": "/about",
+  "description": "Learn about TechStore - your trusted technology partner since 2010",
+  "keywords": [
+    "about",
+    "about us",
+    "company",
+    "who are you",
+    "history",
+    "story",
+    "mission",
+    "locations",
+    "stores",
+    "where are you located",
+    "physical store",
+    "company info",
+    "founded",
+    "how long in business"
+  ],
+  "content": {
+    "main_heading": "About TechStore",
+    "subheading": "Your trusted technology partner since 2010",
+    "story": "Founded in 2010, TechStore has grown from a small online retailer to one of the leading technology stores in the country. We're passionate about bringing the latest technology to our customers at competitive prices.",
+    "mission": "To make cutting-edge technology accessible to everyone through competitive pricing, expert guidance, and exceptional customer service.",
+    "what_we_do": [
+      "Sell premium smartphones, laptops, tablets, and accessories",
+      "Provide expert product recommendations",
+      "Offer flexible financing and payment options",
+      "Deliver 24/7 customer and technical support",
+      "Maintain physical stores across major cities"
+    ],
+    "statistics": {
+      "years_in_business": "15+",
+      "store_locations": "50+",
+      "satisfied_customers": "Over 1 million",
+      "satisfaction_rating": "98%",
+      "shipping": "Same-day shipping available"
+    },
+    "store_locations": [
+      {
+        "city": "New York, NY",
+        "count": 5
+      },
+      {
+        "city": "Los Angeles, CA",
+        "count": 4
+      },
+      {
+        "city": "Chicago, IL",
+        "count": 3
+      },
+      {
+        "city": "Houston, TX",
+        "count": 2
+      },
+      {
+        "other": "And many more across the US"
+      }
+    ]
+  },
+  "faq": [
+    {
+      "question": "When was TechStore founded?",
+      "answer": "TechStore was founded in 2010 and has been serving customers for over 15 years."
+    },
+    {
+      "question": "Do you have physical stores?",
+      "answer": "Yes! We have 50+ store locations across major US cities including New York (5 stores), Los Angeles (4 stores), Chicago (3 stores), and Houston (2 stores)."
+    },
+    {
+      "question": "What is TechStore's mission?",
+      "answer": "Our mission is to make cutting-edge technology accessible to everyone through competitive pricing, expert guidance, and exceptional customer service."
+    },
+    {
+      "question": "How many customers do you have?",
+      "answer": "We've served over 1 million satisfied customers with a 98% customer satisfaction rating."
+    }
+  ]
+}

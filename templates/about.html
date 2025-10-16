@@ -1,0 +1,74 @@
+{% extends "base.html" %}
+
+{% block title %}About - TechStore{% endblock %}
+
+{% block content %}
+<h1>{{ page_data.content.main_heading }}</h1>
+<p class="subtitle">{{ page_data.content.subheading }}</p>
+
+<div class="about-story">
+    <h2>Our Story</h2>
+    <p>{{ page_data.content.story }}</p>
+</div>
+
+<div class="mission">
+    <h2>Our Mission</h2>
+    <p>{{ page_data.content.mission }}</p>
+</div>
+
+<div class="what-we-do">
+    <h2>What We Do</h2>
+    <ul>
+        {% for item in page_data.content.what_we_do %}
+        <li>{{ item }}</li>
+        {% endfor %}
+    </ul>
+</div>
+
+<div class="statistics">
+    <h2>By The Numbers</h2>
+    <div class="stats-grid">
+        <div class="stat-card">
+            <h3>{{ page_data.content.statistics.years_in_business }}</h3>
+            <p>Years in Business</p>
+        </div>
+        <div class="stat-card">
+            <h3>{{ page_data.content.statistics.store_locations }}</h3>
+            <p>Store Locations</p>
+        </div>
+        <div class="stat-card">
+            <h3>{{ page_data.content.statistics.satisfied_customers }}</h3>
+            <p>Satisfied Customers</p>
+        </div>
+        <div class="stat-card">
+            <h3>{{ page_data.content.statistics.satisfaction_rating }}</h3>
+            <p>Satisfaction Rating</p>
+        </div>
+    </div>
+</div>
+
+<div class="locations">
+    <h2>Our Locations</h2>
+    {% for location in page_data.content.store_locations %}
+        {% if location.city %}
+        <div class="location-item">
+            <strong>{{ location.city }}</strong> - {{ location.count }} stores
+        </div>
+        {% elif location.other %}
+        <div class="location-item">
+            {{ location.other }}
+        </div>
+        {% endif %}
+    {% endfor %}
+</div>
+
+<div class="faq-section">
+    <h2>About FAQs</h2>
+    {% for faq in page_data.faq %}
+    <div class="faq-item">
+        <h4>{{ faq.question }}</h4>
+        <p>{{ faq.answer }}</p>
+    </div>
+    {% endfor %}
+</div>
+{% endblock %}

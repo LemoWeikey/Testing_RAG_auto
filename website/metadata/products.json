@@ -1,0 +1,166 @@
+{
+  "page_id": "products",
+  "page_name": "Products",
+  "url": "/products",
+  "description": "Browse our wide range of technology products including smartphones, laptops, tablets, and accessories",
+  "keywords": [
+    "products",
+    "smartphones",
+    "phones",
+    "iphone",
+    "android",
+    "samsung",
+    "google pixel",
+    "laptops",
+    "macbook",
+    "dell",
+    "thinkpad",
+    "hp",
+    "tablets",
+    "ipad",
+    "accessories",
+    "airpods",
+    "keyboard",
+    "mouse",
+    "what do you sell",
+    "product catalog",
+    "available items",
+    "buy phone",
+    "buy laptop"
+  ],
+  "content": {
+    "main_heading": "Our Products",
+    "categories": [
+      {
+        "name": "Smartphones",
+        "items": [
+          {
+            "name": "iPhone 15 Pro",
+            "price": "$999"
+          },
+          {
+            "name": "Samsung Galaxy S24",
+            "price": "$899"
+          },
+          {
+            "name": "Google Pixel 8",
+            "price": "$699"
+          },
+          {
+            "name": "OnePlus 12",
+            "price": "$799"
+          }
+        ]
+      },
+      {
+        "name": "Laptops",
+        "items": [
+          {
+            "name": "MacBook Pro 16\"",
+            "price": "$2,499"
+          },
+          {
+            "name": "MacBook Air 13\"",
+            "price": "$1,199"
+          },
+          {
+            "name": "Dell XPS 15",
+            "price": "$1,799"
+          },
+          {
+            "name": "Dell XPS 13",
+            "price": "$1,299"
+          },
+          {
+            "name": "ThinkPad X1 Carbon",
+            "price": "$1,599"
+          },
+          {
+            "name": "ThinkPad T14",
+            "price": "$1,199"
+          },
+          {
+            "name": "HP Spectre x360",
+            "price": "$1,399"
+          },
+          {
+            "name": "HP Envy 15",
+            "price": "$1,099"
+          },
+          {
+            "name": "ASUS ZenBook 14",
+            "price": "$999"
+          },
+          {
+            "name": "Microsoft Surface Laptop 5",
+            "price": "$1,299"
+          }
+        ]
+      },
+      {
+        "name": "Accessories",
+        "items": [
+          {
+            "name": "AirPods Pro",
+            "price": "$249"
+          },
+          {
+            "name": "Magic Keyboard",
+            "price": "$99"
+          },
+          {
+            "name": "Wireless Mouse",
+            "price": "$79"
+          },
+          {
+            "name": "USB-C Hub",
+            "price": "$49"
+          }
+        ]
+      },
+      {
+        "name": "Tablets",
+        "items": [
+          {
+            "name": "iPad Pro 12.9\"",
+            "price": "$1,099"
+          },
+          {
+            "name": "Samsung Galaxy Tab S9",
+            "price": "$899"
+          },
+          {
+            "name": "Microsoft Surface Pro",
+            "price": "$999"
+          }
+        ]
+      }
+    ]
+  },
+  "faq": [
+    {
+      "question": "What smartphones do you have?",
+      "answer": "We carry iPhone 15 Pro ($999), Samsung Galaxy S24 ($899), Google Pixel 8 ($699), and OnePlus 12 ($799)."
+    },
+    {
+      "question": "Do you sell laptops?",
+      "answer": "Yes! We have a wide selection: MacBook Pro 16\" ($2,499), MacBook Air 13\" ($1,199), Dell XPS 15 ($1,799), Dell XPS 13 ($1,299), ThinkPad X1 Carbon ($1,599), ThinkPad T14 ($1,199), HP Spectre x360 ($1,399), HP Envy 15 ($1,099), ASUS ZenBook 14 ($999), and Microsoft Surface Laptop 5 ($1,299)."
+    },
+    {
+      "question": "What Dell laptops do you have?",
+      "answer": "We carry Dell XPS 15 ($1,799) and Dell XPS 13 ($1,299)."
+    },
+    {
+      "question": "Do you have ThinkPad laptops?",
+      "answer": "Yes! We have ThinkPad X1 Carbon ($1,599) and ThinkPad T14 ($1,199)."
+    },
+    {
+      "question": "What accessories are available?",
+      "answer": "We offer AirPods Pro ($249), Magic Keyboard ($99), Wireless Mouse ($79), USB-C Hub ($49), and more."
+    },
+    {
+      "question": "Do you have tablets?",
+      "answer": "Yes, we sell iPad Pro 12.9\" ($1,099), Samsung Galaxy Tab S9 ($899), and Microsoft Surface Pro ($999)."
+    }
+  ]
+}

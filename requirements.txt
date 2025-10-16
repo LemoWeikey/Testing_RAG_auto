@@ -1,0 +1,23 @@
+# Core Dependencies
+flask==3.0.0
+flask-cors==4.0.0
+gunicorn==21.2.0
+
+# LangChain
+langchain>=0.1.0
+langchain-community>=0.0.38
+langchain-openai>=0.0.5
+langgraph>=0.0.26
+
+# Vector Store
+chromadb>=0.4.22
+
+# OpenAI (for embeddings + LLM)
+openai>=1.10.0
+
+# Web Search
+tavily-python>=0.3.0
+
+# Utilities
+python-dotenv==1.0.0
+pydantic>=2.0.0

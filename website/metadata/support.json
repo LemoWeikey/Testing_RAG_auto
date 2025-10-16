@@ -1,0 +1,106 @@
+{
+  "page_id": "support",
+  "page_name": "Support",
+  "url": "/support",
+  "description": "24/7 customer support, returns, refunds, technical assistance, and warranty information",
+  "keywords": [
+    "support",
+    "help",
+    "customer service",
+    "contact",
+    "phone number",
+    "email",
+    "live chat",
+    "return",
+    "refund",
+    "warranty",
+    "technical support",
+    "troubleshooting",
+    "repair",
+    "broken",
+    "defective",
+    "issue",
+    "problem",
+    "track order",
+    "cancel order",
+    "how to return",
+    "return policy",
+    "customer support hours"
+  ],
+  "content": {
+    "main_heading": "Customer Support",
+    "subheading": "We're here to help 24/7",
+    "contact_methods": [
+      {
+        "method": "Phone",
+        "details": "1-800-TECH-STORE (24/7)"
+      },
+      {
+        "method": "Email",
+        "details": "support@techstore.com"
+      },
+      {
+        "method": "Live Chat",
+        "details": "Available on this page"
+      },
+      {
+        "method": "Walk-in",
+        "details": "Visit our stores (Mon-Sat 9AM-8PM)"
+      }
+    ],
+    "support_topics": [
+      {
+        "title": "Order Issues",
+        "description": "Track your order, modify orders, or request cancellations",
+        "response_time": "2 hours"
+      },
+      {
+        "title": "Returns & Refunds",
+        "details": [
+          "30-day return policy on all products",
+          "Free return shipping on defective items",
+          "Refunds processed within 5-7 business days"
+        ]
+      },
+      {
+        "title": "Technical Support",
+        "services": [
+          "Device setup and troubleshooting",
+          "Software installation assistance",
+          "Warranty claims and repairs"
+        ]
+      },
+      {
+        "title": "Account Help",
+        "description": "Reset password, update profile, manage subscriptions"
+      }
+    ],
+    "warranty_info": [
+      "1-year manufacturer warranty on all products",
+      "Extended warranty options available (2-3 years)",
+      "Accidental damage protection plans"
+    ]
+  },
+  "faq": [
+    {
+      "question": "How do I contact support?",
+      "answer": "Call 1-800-TECH-STORE (24/7), email support@techstore.com, use live chat, or visit our stores Mon-Sat 9AM-8PM."
+    },
+    {
+      "question": "What is your return policy?",
+      "answer": "We have a 30-day return policy on all products with free return shipping on defective items. Refunds are processed within 5-7 business days."
+    },
+    {
+      "question": "Do you offer warranty?",
+      "answer": "Yes! All products come with a 1-year manufacturer warranty. Extended warranties (2-3 years) and accidental damage protection are also available."
+    },
+    {
+      "question": "How can I track my order?",
+      "answer": "Contact our support team at 1-800-TECH-STORE or support@techstore.com for order tracking assistance."
+    },
+    {
+      "question": "Can I get technical help?",
+      "answer": "Absolutely! We provide device setup, troubleshooting, software installation assistance, and warranty repairs."
+    }
+  ]
+}

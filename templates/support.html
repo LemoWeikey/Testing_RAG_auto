@@ -1,0 +1,65 @@
+{% extends "base.html" %}
+
+{% block title %}Support - TechStore{% endblock %}
+
+{% block content %}
+<h1>{{ page_data.content.main_heading }}</h1>
+<p class="subtitle">{{ page_data.content.subheading }}</p>
+
+<div class="contact-methods">
+    <h2>Contact Us</h2>
+    <div class="contact-grid">
+        {% for contact in page_data.content.contact_methods %}
+        <div class="contact-card">
+            <h3>{{ contact.method }}</h3>
+            <p>{{ contact.details }}</p>
+        </div>
+        {% endfor %}
+    </div>
+</div>
+
+<div class="support-topics">
+    <h2>How Can We Help?</h2>
+    {% for topic in page_data.content.support_topics %}
+    <div class="support-topic-card">
+        <h3>{{ topic.title }}</h3>
+        {% if topic.description %}
+        <p>{{ topic.description }}</p>
+        {% endif %}
+        {% if topic.details %}
+        <ul>
+            {% for detail in topic.details %}
+            <li>{{ detail }}</li>
+            {% endfor %}
+        </ul>
+        {% endif %}
+        {% if topic.services %}
+        <ul>
+            {% for service in topic.services %}
+            <li>{{ service }}</li>
+            {% endfor %}
+        </ul>
+        {% endif %}
+    </div>
+    {% endfor %}
+</div>
+
+<div class="warranty-info">
+    <h2>Warranty Information</h2>
+    <ul>
+        {% for warranty in page_data.content.warranty_info %}
+        <li>{{ warranty }}</li>
+        {% endfor %}
+    </ul>
+</div>
+
+<div class="faq-section">
+    <h2>Support FAQs</h2>
+    {% for faq in page_data.faq %}
+    <div class="faq-item">
+        <h4>{{ faq.question }}</h4>
+        <p>{{ faq.answer }}</p>
+    </div>
+    {% endfor %}
+</div>
+{% endblock %}

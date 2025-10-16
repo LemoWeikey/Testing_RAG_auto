@@ -1,0 +1,32 @@
+{% extends "base.html" %}
+
+{% block title %}Home - TechStore{% endblock %}
+
+{% block content %}
+<div class="hero">
+    <h1>{{ page_data.content.main_heading }}</h1>
+    <p class="hero-subtitle">{{ page_data.content.subheading }}</p>
+</div>
+
+<div class="features">
+    <h2>Why Choose TechStore?</h2>
+    <div class="features-grid">
+        {% for feature in page_data.content.features %}
+        <div class="feature-card">
+            <h3>{{ feature.title }}</h3>
+            <p>{{ feature.description }}</p>
+        </div>
+        {% endfor %}
+    </div>
+</div>
+
+<div class="faq-section">
+    <h2>Frequently Asked Questions</h2>
+    {% for faq in page_data.faq %}
+    <div class="faq-item">
+        <h4>{{ faq.question }}</h4>
+        <p>{{ faq.answer }}</p>
+    </div>
+    {% endfor %}
+</div>
+{% endblock %}

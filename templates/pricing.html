@@ -1,0 +1,53 @@
+{% extends "base.html" %}
+
+{% block title %}Pricing - TechStore{% endblock %}
+
+{% block content %}
+<h1>{{ page_data.content.main_heading }}</h1>
+
+<div class="payment-methods">
+    <h2>Payment Methods</h2>
+    <ul>
+        {% for method in page_data.content.payment_methods %}
+        <li>{{ method }}</li>
+        {% endfor %}
+    </ul>
+</div>
+
+<div class="financing-options">
+    <h2>Financing Options</h2>
+    <div class="plans-grid">
+        {% for plan in page_data.content.financing_options %}
+        <div class="plan-card">
+            <h3>{{ plan.name }}</h3>
+            <p>{{ plan.description }}</p>
+            {% if plan.details %}
+            <p class="plan-details">{{ plan.details }}</p>
+            {% endif %}
+        </div>
+        {% endfor %}
+    </div>
+</div>
+
+<div class="discounts">
+    <h2>Available Discounts</h2>
+    <div class="discounts-grid">
+        {% for discount in page_data.content.discounts %}
+        <div class="discount-card">
+            <h3>{{ discount.type }}</h3>
+            <p>{{ discount.value }}</p>
+        </div>
+        {% endfor %}
+    </div>
+</div>
+
+<div class="faq-section">
+    <h2>Pricing FAQs</h2>
+    {% for faq in page_data.faq %}
+    <div class="faq-item">
+        <h4>{{ faq.question }}</h4>
+        <p>{{ faq.answer }}</p>
+    </div>
+    {% endfor %}
+</div>
+{% endblock %}
